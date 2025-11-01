@@ -1,0 +1,124 @@
+/**
+ * Included when fields of this type are rendered for editing by publishers.
+ */
+.acf-field-repeater-v1-title-subititle-image .setting-font-size {
+  color: green;
+}
+
+.wp-editor-wrap {
+  margin-bottom: 1rem;
+}
+
+.image-container,
+.field-row {
+  padding: 0.5rem;
+  border-radius: 0.5rem;
+  background-color: transparent;
+  border: 1px dashed #ccc;
+  box-shadow: 0 1px 1px rgba(0, 0, 0, 0.1);
+}
+
+.image-preview {
+  width: 100%;
+  max-height: 150px;
+  object-fit: cover;
+}
+
+.button.remove-image,
+.button.remove-field {
+  border: 1px solid red;
+  background-color: #f7f7f7;
+  color: red;
+  box-shadow: 0 1px 1px rgba(0, 0, 0, 0.1);
+}
+
+.button.remove-image:hover {
+  border: 1px solid red;
+  background-color: red;
+  color: #f7f7f7;
+}
+
+.quicktags-toolbar {
+  margin-bottom: 1rem;
+}
+
+.image-preview-actions {
+  display: flex;
+  gap: 8px;
+}
+
+.acf-field-builder-form {
+  padding: 1rem;
+  background: #fff;
+  border-radius: 0.5rem;
+}
+.acf-field-builder-actions {
+  display: flex;
+  gap: 8px;
+  margin-top: 1rem;
+  margin-left: 2.25rem;
+}
+.field-row {
+  margin-bottom: 1rem;
+}
+.button.remove-row {
+  margin-top: 1rem;
+  background-color: red;
+  color: white;
+  border: 1px solid red;
+  display: flex;
+  margin-left: auto;
+  transition: all 0.2s ease-in-out;
+}
+.button.remove-row:hover {
+  background-color: white;
+  color: red;
+  border: 1px solid red;
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.1);
+}
+.button.add-repeater-row {
+  margin-top: 1rem;
+  color: green;
+  border: 1px solid green;
+  transition: all 0.2s ease-in-out;
+}
+.button.add-repeater-row:hover {
+  background-color: green;
+  color: white;
+  border: 1px solid green;
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.1);
+}
+.field-row input,
+.field-row textarea,
+.field-row select {
+  min-width: 100%;
+}
+
+.image-preview-actions {
+  position: relative;
+}
+.image-preview-actions .button {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  justify-content: center;
+}
+
+.image-container {
+  width: fit-content;
+}
+
+.acf-custom-repeater-row.existing-row:not(:last-child) {
+  padding-bottom: 1rem;
+  border-bottom: 1px solid #ccc;
+  margin-bottom: 1rem;
+}
+
+._acfcfbwrf_return_structure{
+  margin-top: 1rem;
+  background-color: #fff;
+  border-radius: 0.5rem;
+  padding: 1rem;
+  margin-bottom: 1rem;
+  box-shadow: 0 1px 1px rgba(0, 0, 0, 0.1);
+}
