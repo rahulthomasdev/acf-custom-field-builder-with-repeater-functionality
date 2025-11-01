@@ -30,7 +30,7 @@ Ideal for developers, designers, and site administrators who need flexible, data
 
 1. Upload the plugin folder to the `/wp-content/plugins/` directory.
 2. Activate the plugin through the **Plugins** menu in WordPress.
-3. Navigate to the plugin’s settings page to start creating your custom fields.
+3. Navigate to the plugin's settings page to start creating your custom fields.
 
 == Frequently Asked Questions ==
 
